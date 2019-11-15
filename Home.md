@@ -17,4 +17,4 @@ Esto nos trae todo aquello que debamos tener instalado para que la app funcione 
 -Luego sobre la carpera /supermercado/web, correr el siguiente comando:
 ng serve --open
 
-Cada vez que realicemos un cambio en el codigo de nuestra app, los cambios realizados se verán automaticamente reflejados en la pagina, ya que estamos hablando de herramientas reactiva.
+Cada vez que realicemos un cambio en el codigo de nuestra app, los cambios realizados se verán automaticamente reflejados en la pagina, ya que estamos hablando de herramientas...Sigo después. ZZZZZZ
